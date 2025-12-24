@@ -1,0 +1,13 @@
+{
+  "connector.class": "io.debezium.connector.mongodb.MongoDbSinkConnector",
+  "topics": "topic.public.products",
+  "mongodb.connection.string": "mongodb://istad:qwerqwer@ptm-mongodb:27017",
+  "sink.database": "debezium",
+  "sink.collection": "products",
+  "key.ignore": "false",
+  "mongodb.change.data.capture.handler": "io.debezium.connector.mongodb.sink.eventhandler.relational.RelationalEventHandler",
+  "key.converter": "org.apache.kafka.connect.json.JsonConverter",
+  "key.converter.schemas.enable": "false",
+  "value.converter": "org.apache.kafka.connect.json.JsonConverter",
+  "value.converter.schemas.enable": "false"
+}
